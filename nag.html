@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>명절 잔소리 청구서 만들기</title>
+<meta property="og:title" content="명절 잔소리 청구서 만들기">
+<meta property="og:description" content="올해 들은 잔소리를 고르면 합계 금액까지 찍힌 청구서 이미지를 만들어 드립니다. 설날 가족 단톡방용.">
+<meta name="description" content="올해 들은 잔소리를 고르면 합계 금액까지 찍힌 청구서 이미지를 만들어 드립니다. 설날 가족 단톡방용.">
+<link rel="canonical" href="https://chw2035-a11y.github.io/nag.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--red:light-dark(#d9321f,#8f1d10);--bg:light-dark(#fff,#1b1110);--ink:light-dark(#241513,#f6e9e6);--mute:light-dark(#6d5a57,#c0a9a5);--line:light-dark(#e2d3d0,#48302c);--hot:light-dark(#c42614,#ff8c78);--pop:#ffd23e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding:clamp(28px,4.5vw,60px) max(5vw,16px)}.band>*{max-width:1100px;margin-inline:auto}
+.hero{background:var(--red);color:#fff;padding-bottom:0;overflow:hidden}
+.hero>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:center}
+h1,h2{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;font-weight:400;line-height:1.12;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:29px}h3{margin:22px 0 4px;font-size:18px}
+p{margin:12px 0;max-width:42em}.hero p{font-size:18px}
+.paper{background:#fffdf8;color:#241513;padding:28px 24px 44px;align-self:end;box-shadow:14px 0 0 #0002;font-variant-numeric:tabular-nums}
+.paper b.t{display:block;text-align:center;font-size:21px}.paper small{display:block;text-align:center;font-size:14px;color:#6d5a57;border-bottom:2px dashed #b9a5a1;padding-bottom:14px;margin-bottom:8px}
+.ln{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.ln span:first-child{overflow-wrap:anywhere}.ln span:last-child{white-space:nowrap}
+.ln s{color:#7c6a67;margin-right:8px;font-size:14px}.sum{border-top:2px dashed #b9a5a1;margin-top:8px;padding-top:12px;font-weight:700;font-size:21px}.sum span:last-child{color:#c42614}
+label{font-size:14px;color:var(--mute);display:block}input,button{font:inherit;font-size:16px;min-height:44px;border-radius:4px}
+input{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 10px;margin-top:3px}
+input[type=range]{padding:0;border:0;accent-color:var(--hot)}
+button{border:2px solid var(--ink);background:none;color:inherit;padding:6px 16px;font-weight:700;cursor:pointer}button.m{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+.it{display:grid;grid-template-columns:1.6fr 1.2fr .8fr .8fr .9fr auto;gap:10px;align-items:end;padding:14px 0;border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.plan{background:var(--pop);color:#241513}.plan .big{font-family:"Black Han Sans",sans-serif;font-size:clamp(34px,6vw,54px);line-height:1.15;margin:0;max-width:none}
+.plan label{color:#241513;font-size:16px;font-weight:500;max-width:560px;margin:20px 0 0!important}.plan input{accent-color:#c42614;background:none}
+.o{display:grid;grid-template-columns:2em minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center;padding:8px 0}.o>b{font-size:20px}.o>span{overflow-wrap:anywhere;line-height:1.3}
+.tr{display:block;position:relative;height:32px;background:#0001}.tr i{position:absolute;inset:0 auto 0 0;background:#c42614}.tr em{position:absolute;right:8px;top:4px;font-style:normal;font-weight:700;font-size:15px;background:#ffd23e;padding:0 6px}
+.mute{font-size:14px;color:var(--mute)}#msg{min-height:1.6em}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 48px}
+@media(max-width:760px){.hero>div{grid-template-columns:minmax(0,1fr)}.it{grid-template-columns:repeat(6,1fr)}.it label:nth-child(1),.it label:nth-child(2){grid-column:span 3}.it label:nth-child(3),.it label:nth-child(4),.it label:nth-child(5){grid-column:span 2}.it button{grid-column:1/-1;justify-self:end}.o{grid-template-columns:1.4em minmax(0,7em) minmax(0,1fr)}}
+footer a{color:var(--hot);display:inline-block;padding:6px 0}footer p{margin:0 auto}
+main a{color:var(--hot)}main h1{font-size:clamp(30px,5vw,44px)}main h2{margin-top:36px}main{max-width:760px!important}table{border-collapse:collapse;width:100%;margin:18px 0;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);padding:10px 6px;text-align:right}th:first-child,td:first-child{text-align:left}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px 24px;margin:24px 0}select{font:inherit;width:100%;min-height:44px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);padding:6px 10px;margin-top:3px}.res{background:var(--pop);color:#241513;padding:22px 24px}.res p{margin:6px 0}.res .big{font-family:"Black Han Sans",sans-serif;font-size:clamp(30px,6vw,46px);line-height:1.2}#cv{display:block;width:100%;max-width:420px;height:auto;margin:24px auto 0;box-shadow:0 2px 14px #0003}.bar{justify-content:center}.n{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}.n small{display:block;color:var(--mute);font-size:14px}.q{display:flex;align-items:center;gap:6px}.q button{width:44px;padding:0}.q output{min-width:2em;text-align:center;font-weight:700}.ck{display:flex;gap:10px;align-items:center;font-size:16px;color:var(--ink);margin:18px 0}.ck input{width:22px;min-height:22px;margin:0}</style></head><body>
+<div class="band"><main><p><a href="./">다른 영수증 보기</a></p><h1>명절 잔소리 청구서</h1>
+<p>들은 만큼 청구하세요. 같은 잔소리는 세 번째부터 두 배입니다.</p>
+<div class="f"><label>받는 사람<input id="to" maxlength="12" value="우리 가족"></label><label>직접 쓰는 잔소리<input id="mt" maxlength="14" placeholder="예: 머리가 그게 뭐니"></label></div>
+<div id="li"></div>
+<label class="ck"><input type="checkbox" id="fr">세뱃돈을 받아서 전액 면제</label>
+<canvas id="cv" width="1080" height="1500" role="img" aria-label="잔소리 청구서"></canvas>
+<div class="bar"><button class="m" id="save" type="button">이미지로 저장</button><button id="share" type="button" hidden>공유하기</button></div>
+<p class="mute" id="msg" role="status"></p>
+<p class="mute">재미로 만드는 청구서입니다. 적은 내용은 이 기기 밖으로 보내지 않습니다.</p>
+<h2>회사에도 청구할 게 있다면</h2><p>그동안 회사에 낸 시간은 <a href="quit.html">퇴사 영수증</a>으로 끊어 보세요.</p>
+</main></div>
+<script>
+const $=i=>document.getElementById(i),k=x=>x.toLocaleString('ko-KR');
+const N=[['만나는 사람은 있니',5],['결혼은 언제 하니',10],['취직은 했니',10],['월급은 얼마나 받니',10],['살 좀 빼야겠다',10],['차는 언제 사니',5],['집은 샀니',20],['애는 언제 낳니',30],['누구네 애는 말이야',20],['다 너 잘되라고',50],['',10]].map(([t,p])=>({t,p:p*1e4,c:0}));N[1].c=3;N[8].c=1;N[9].c=1;
+const cost=r=>r.p*Math.min(r.c,2)+r.p*2*Math.max(0,r.c-2);
+N.forEach((r,i)=>{const d=document.createElement('div');d.className='n';d.innerHTML='<span><b></b><small></small></span><span class="q"><button type="button">−</button><output></output><button type="button">+</button></span>';
+const [m,p]=d.querySelectorAll('button');m.onclick=()=>{r.c=Math.max(0,r.c-1);run()};p.onclick=()=>{r.c=Math.min(20,r.c+1);run()};r.el=d;$('li').append(d)});
+const F='"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif',H='"Black Han Sans",'+F;
+function run(){N[10].t=$('mt').value.trim();N[10].el.hidden=!N[10].t;N[10].el.style.display=N[10].t?'':'none';
+N.forEach(r=>{const e=r.el;e.querySelector('b').textContent=r.t;e.querySelector('small').textContent='한 번에 '+k(r.p)+'원';e.querySelector('output').textContent=r.c;const [m,p]=e.querySelectorAll('button');m.setAttribute('aria-label',r.t+' 줄이기');p.setAttribute('aria-label',r.t+' 늘리기')});draw()}
+function draw(){const L=N.filter(r=>r.c&&r.t),free=$('fr').checked,sum=L.reduce((s,r)=>s+cost(r),0),c=$('cv'),n=Math.max(1,L.length),end=370+n*84;c.height=end+560;const x=c.getContext('2d');x.fillStyle='#fffdf8';x.fillRect(0,0,1080,c.height);
+const t=(s,X,Y,f,al,col,w)=>{x.font=f;x.textAlign=al||'left';x.fillStyle=col||'#241513';w?x.fillText(s,X,Y,w):x.fillText(s,X,Y)},dash=Y=>{x.strokeStyle='#b9a5a1';x.lineWidth=4;x.setLineDash([16,12]);x.beginPath();x.moveTo(80,Y);x.lineTo(1000,Y);x.stroke()};
+t('잔소리 청구서',540,165,'104px '+H,'center');t(($('to').value.trim()||'우리 가족')+' 귀하',540,240,'42px '+F,'center','#6d5a57');dash(290);
+if(!L.length)t('올해는 잔소리가 없었습니다',540,385,'44px '+F,'center');
+L.forEach((r,i)=>{const Y=378+i*84;t(r.t,80,Y,'44px '+F,'left',0,500);t(r.c+'번',690,Y,'38px '+F,'right',r.c>2?'#c42614':'#6d5a57');t(k(cost(r))+'원',1000,Y,'700 44px '+F,'right')});
+dash(end);t(free?'세뱃돈 받음':'내실 금액',80,end+90,'700 48px '+F);t(free?'전액 면제':k(sum)+'원',1000,end+195,'116px '+H,'right','#c42614',920);
+if(free&&sum){t(k(sum)+'원',1000,end+88,'44px '+F,'right','#6d5a57');const w=x.measureText(k(sum)+'원').width;x.setLineDash([]);x.strokeStyle='#6d5a57';x.beginPath();x.moveTo(1000-w,end+73);x.lineTo(1000,end+73);x.stroke()}
+dash(end+250);t(free?'새해 복 많이 받으세요':'세뱃돈으로도 받습니다',540,end+345,'60px '+H,'center');t(free?'내년에도 잘 부탁드립니다':'세 번째부터는 두 배로 청구됩니다',540,end+405,'34px '+F,'center','#6d5a57');t(location.host?location.host+'/nag.html':'',540,end+490,'30px '+F,'center','#6d5a57')}
+['to','mt','fr'].forEach(i=>$(i).addEventListener('input',()=>{if(i=='mt'&&!N[10].c)N[10].c=1;run()}));
+const blob=()=>new Promise(r=>$('cv').toBlob(r,'image/png'));
+$('save').onclick=async()=>{const u=URL.createObjectURL(await blob()),l=document.createElement('a');l.href=u;l.download='잔소리청구서.png';l.click();setTimeout(()=>URL.revokeObjectURL(u),5e3);$('msg').textContent='이미지를 저장했습니다.'};
+if(navigator.canShare&&navigator.canShare({files:[new File([''],'a.png',{type:'image/png'})]})){$('share').hidden=false;$('share').onclick=async()=>{try{await navigator.share({files:[new File([await blob()],'nag.png',{type:'image/png'})],title:'잔소리 청구서'})}catch(e){if(e.name!='AbortError')$('msg').textContent='공유하지 못했습니다. 이미지로 저장해 주세요.'}}}
+run();const load=()=>{if(!document.fonts)return;const g='잔소리 청구서전액면제원0123456789,세뱃돈으로도받습니다새해복많이으요';const u=N.map(r=>r.t).join('')+$('to').value+'귀하번내실금액돈받음올해는잔소리가없었습니다';Promise.all([document.fonts.load('104px "Black Han Sans"',g),document.fonts.load('44px "IBM Plex Sans KR"',u),document.fonts.load('700 44px "IBM Plex Sans KR"',u+g)]).then(draw,()=>{})};load();['to','mt'].forEach(i=>$(i).addEventListener('change',load));
+</script></body></html>
