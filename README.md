@@ -2,6 +2,6 @@
 
 할부 여러 건의 진짜 가격과 갚는 순서를 알려주는 무료 계산기입니다.
 
-사이트: https://chw2035-a11y.github.io/real-receipt/
+사이트: https://chw2035-a11y.github.io/
 
 빌드 과정이 없는 정적 페이지입니다. `index.html`을 브라우저로 열면 바로 작동합니다.
